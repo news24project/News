@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<title>إضافة خبر</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body class="admin-page">
+
+<aside class="sidebar">
+  <div class="sidebar-logo">⚙️ لوحة التحكم</div>
+  <a href="dashboard.html">📊 الرئيسية</a>
+  <a href="manage_news.html">📰 إدارة الأخبار</a>
+  <a href="add_news.html" class="active">➕ إضافة خبر</a>
+  <a href="manage_cats.html">🗂 التصنيفات</a>
+  <a href="manage_users.html">👥 المستخدمون</a>
+  <a href="login.html" class="logout">🚪 خروج</a>
+</aside>
+
+<div class="admin-content">
+  <div class="admin-header">
+    <h2>إضافة خبر جديد</h2>
+  </div>
+
+  <div class="form-wrap">
+    <label>عنوان الخبر *</label>
+    <input type="text" placeholder="أدخل عنوان الخبر">
+
+    <label>التصنيف *</label>
+    <select>
+      <option value="">اختر تصنيفاً</option>
+      <option>سياسة</option>
+      <option>رياضة</option>
+      <option>تقنية</option>
+      <option>اقتصاد</option>
+      <option>صحة</option>
+    </select>
+
+    <label>تاريخ النشر</label>
+    <input type="date" value="2025-03-27">
+
+    <label>محتوى الخبر *</label>
+    <textarea placeholder="اكتب محتوى الخبر هنا..."></textarea>
+
+    <label>صورة الخبر</label>
+    <input type="file" accept="image/*">
+
+    <div class="form-actions">
+      <button onclick="alert('تم الحفظ بنجاح!'); location.href='manage_news.html'">حفظ</button>
+      <a href="manage_news.html" class="btn-cancel">إلغاء</a>
+    </div>
+  </div>
+</div>
+
+</body>
+</html>

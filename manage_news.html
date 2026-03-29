@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<title>إدارة الأخبار</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body class="admin-page">
+
+<aside class="sidebar">
+  <div class="sidebar-logo">⚙️ لوحة التحكم</div>
+  <a href="dashboard.html">📊 الرئيسية</a>
+  <a href="manage_news.html" class="active">📰 إدارة الأخبار</a>
+  <a href="add_news.html">➕ إضافة خبر</a>
+  <a href="manage_cats.html">🗂 التصنيفات</a>
+  <a href="manage_users.html">👥 المستخدمون</a>
+  <a href="login.html" class="logout">🚪 خروج</a>
+</aside>
+
+<div class="admin-content">
+  <div class="admin-header">
+    <h2>إدارة الأخبار</h2>
+    <a href="add_news.html" class="btn">+ إضافة خبر</a>
+  </div>
+
+  <div class="filter-bar">
+    <input type="text" placeholder="بحث...">
+    <select>
+      <option>كل التصنيفات</option>
+      <option>سياسة</option>
+      <option>رياضة</option>
+      <option>تقنية</option>
+      <option>اقتصاد</option>
+    </select>
+  </div>
+
+  <table>
+    <thead>
+      <tr><th>#</th><th>العنوان</th><th>التصنيف</th><th>التاريخ</th><th>إجراءات</th></tr>
+    </thead>
+    <tbody>
+      <tr><td>1</td><td>اجتماع طارئ لوزراء الخارجية العرب</td><td>سياسة</td><td>2025/03/27</td><td><a href="add_news.html">تعديل</a> | <a href="#">حذف</a></td></tr>
+      <tr><td>2</td><td>المنتخب يحقق فوزاً في التصفيات</td><td>رياضة</td><td>2025/03/26</td><td><a href="add_news.html">تعديل</a> | <a href="#">حذف</a></td></tr>
+      <tr><td>3</td><td>إطلاق منصة تعليمية رقمية</td><td>تقنية</td><td>2025/03/25</td><td><a href="add_news.html">تعديل</a> | <a href="#">حذف</a></td></tr>
+      <tr><td>4</td><td>ارتفاع أسعار النفط عقب أوبك</td><td>اقتصاد</td><td>2025/03/24</td><td><a href="add_news.html">تعديل</a> | <a href="#">حذف</a></td></tr>
+      <tr><td>5</td><td>دراسة طبية حول فوائد الصيام</td><td>صحة</td><td>2025/03/23</td><td><a href="add_news.html">تعديل</a> | <a href="#">حذف</a></td></tr>
+    </tbody>
+  </table>
+</div>
+
+</body>
+</html>

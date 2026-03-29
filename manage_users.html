@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<title>إدارة المستخدمين</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body class="admin-page">
+
+<aside class="sidebar">
+  <div class="sidebar-logo">⚙️ لوحة التحكم</div>
+  <a href="dashboard.html">📊 الرئيسية</a>
+  <a href="manage_news.html">📰 إدارة الأخبار</a>
+  <a href="add_news.html">➕ إضافة خبر</a>
+  <a href="manage_cats.html">🗂 التصنيفات</a>
+  <a href="manage_users.html" class="active">👥 المستخدمون</a>
+  <a href="login.html" class="logout">🚪 خروج</a>
+</aside>
+
+<div class="admin-content">
+  <div class="admin-header">
+    <h2>إدارة المستخدمين</h2>
+    <button onclick="alert('إضافة مستخدم')" class="btn">+ إضافة مستخدم</button>
+  </div>
+
+  <table>
+    <thead><tr><th>#</th><th>الاسم</th><th>اسم المستخدم</th><th>الدور</th><th>إجراءات</th></tr></thead>
+    <tbody>
+      <tr><td>1</td><td>محمد أحمد</td><td>admin</td><td>مدير</td><td><a href="#">تعديل</a> | <a href="#">حذف</a></td></tr>
+      <tr><td>2</td><td>أحمد علي</td><td>ahmed</td><td>محرر</td><td><a href="#">تعديل</a> | <a href="#">حذف</a></td></tr>
+      <tr><td>3</td><td>سارة محمد</td><td>sara</td><td>زائر</td><td><a href="#">تعديل</a> | <a href="#">حذف</a></td></tr>
+    </tbody>
+  </table>
+</div>
+
+</body>
+</html>
